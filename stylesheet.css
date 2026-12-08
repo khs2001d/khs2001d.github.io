@@ -199,26 +199,17 @@ h2 {
   padding: 2.5%;
 }
 
-/* Circular frame; the portrait is bottom-aligned and slightly enlarged so the
-   suit fills the bottom of the circle while the hair stays inside. */
+/* Circular frame with a thin border around the square portrait. */
 .bio-photo a {
   display: block;
-  position: relative;
-  aspect-ratio: 1;
   overflow: hidden;
   border: 1px solid #000;
   border-radius: 50%;
-  background: var(--bg);
 }
 
 .bio-photo img {
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: auto;
-  max-width: none;
-  height: 110%;
+  width: 100%;
+  height: auto;
   display: block;
 }
 
